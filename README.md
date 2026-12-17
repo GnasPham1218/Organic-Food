@@ -32,6 +32,65 @@ This is the web and backend part of our graduation project at Ho Chi Minh City U
   </tr>
 </table>
 
+<details>
+<summary><b>Shopping and orders (13 more)</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/category-menu.jpg" alt="Category menu page" width="420"><br><sub>Category menu</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/product-description.jpg" alt="Product description page" width="420"><br><sub>Product description</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/product-information.jpg" alt="Product information page" width="420"><br><sub>Product information</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/product-reviews.jpg" alt="Product reviews page" width="420"><br><sub>Product reviews</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/certificate-detail.jpg" alt="Certificate of a product page" width="420"><br><sub>Certificate of a product</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/vouchers.jpg" alt="Vouchers page" width="420"><br><sub>Vouchers</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/payment-confirm.jpg" alt="Payment details page" width="420"><br><sub>Payment details</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/qr-payment.jpg" alt="QR bank transfer page" width="420"><br><sub>QR bank transfer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/order-success.jpg" alt="Order placed page" width="420"><br><sub>Order placed</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/order-history.jpg" alt="Order history page" width="420"><br><sub>Order history</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/return-request.jpg" alt="Return request page" width="420"><br><sub>Return request</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/certificates.jpg" alt="Certificates page" width="420"><br><sub>Certificates</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/about.jpg" alt="About us page" width="420"><br><sub>About us</sub></td>
+  </tr>
+</table>
+</details>
+
+<details>
+<summary><b>Account pages (8 more)</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/sign-in.jpg" alt="Sign in page" width="420"><br><sub>Sign in</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/sign-up.jpg" alt="Sign up page" width="420"><br><sub>Sign up</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/verify-otp.jpg" alt="Email OTP page" width="420"><br><sub>Email OTP</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/forgot-password.jpg" alt="Forgot password page" width="420"><br><sub>Forgot password</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/reset-otp.jpg" alt="Reset password OTP page" width="420"><br><sub>Reset password OTP</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/new-password.jpg" alt="New password page" width="420"><br><sub>New password</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/profile.jpg" alt="Profile page" width="420"><br><sub>Profile</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/addresses.jpg" alt="Delivery addresses page" width="420"><br><sub>Delivery addresses</sub></td>
+  </tr>
+</table>
+</details>
+
 ### Admin site
 
 <table>
@@ -48,6 +107,27 @@ This is the web and backend part of our graduation project at Ho Chi Minh City U
     <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-permissions.jpg" alt="Roles and permissions page" width="420"><br><sub>Roles and permissions</sub></td>
   </tr>
 </table>
+
+<details>
+<summary><b>Admin pages (5 more)</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-customers.jpg" alt="Customers page" width="420"><br><sub>Customers</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-employees.jpg" alt="Employees page" width="420"><br><sub>Employees</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-categories.jpg" alt="Categories page" width="420"><br><sub>Categories</sub></td>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-suppliers.jpg" alt="Suppliers page" width="420"><br><sub>Suppliers</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/screenshots/admin-backup.jpg" alt="Backup and restore page" width="420"><br><sub>Backup and restore</sub></td>
+  </tr>
+</table>
+</details>
+
+<sub>Personal and payment details are hidden in these screenshots.</sub>
 
 ## Features
 
